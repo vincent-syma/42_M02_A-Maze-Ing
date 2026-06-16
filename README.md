@@ -1,5 +1,7 @@
 # 42_M03: A-Maze-Ing
 
+![Preview of maze with cat pattern](screenshots/a-maze-ing_01.jpg)
+
 ## Table of Contents
 - [Description](#description)
 - [Instructions](#instructions)
@@ -69,7 +71,7 @@ Install the maze generator packages including all required dependencies from `pa
 ```bash
 pip install mazegen-1.0-py3-none-any.whl
 # or
-pip install mazegen-1.0.tar.gz  
+pip install mazegen-1.0.tar.gz
 ```
 
 In case you make adjustments to the source code, delete the `packages` folder and generate updated packages into `dist` folder:
@@ -129,6 +131,8 @@ If it is not specified, it is set to the `default` theme.
 
 The themes can also be changed after running the program by choosing option 3 from the menu (`Change theme`).
 
+![Cat maze in neon color theme](screenshots/a-maze-ing_03.jpg)
+![Cat maze in pastel color theme](screenshots/a-maze-ing_04.jpg)
 
 #### Patterns
 According to the subject we have to implement 42 pattern inside the maze. We made this part modifiable so the pattern can be changed to the different one or switched off.
@@ -136,7 +140,10 @@ According to the subject we have to implement 42 pattern inside the maze. We mad
 Patterns are defined in `utils/patterns.py` and they also can be modified.
 
 User can choose the pattern in the `config file`.
-If it is not specified, it is set to the `42` pattern.
+If it is not specified, it is set to the `cat` pattern.
+
+![Maze with 42 pattern](screenshots/a-maze-ing_06.jpg)
+![Maze with heart pattern](screenshots/a-maze-ing_07.jpg)
 
 For now this functionality works only for patterns without holes inside of them. In the future we would love to improve the rendering algorithm to be able to handle more sophisticated patterns and add other possibilities like allignment (now it is always in the center).
 
